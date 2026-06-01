@@ -50,7 +50,7 @@ The simulation script evaluates three distinct physical configurations:
 
 3. **Physically Constrained Single-Angle Limit ($\eta_{\text{var}} = 0.52$, Single-Angle)**:
    Simulates transient EOM-induced spatial beam walk-off leading to a single-angle response under strict physical constraints ($\eta_{\text{base}} + \eta_{\text{var}} = 1.0$).
-   * **Expected Bound**: $S_{\text{max}} \approx 2.264$, $\delta \approx 0.199$. This closes $61\%$ of the gap between the classical bound ($S=2.0$) and the experimental observation ($S \approx 2.40$).
+   * **Expected Bound**: $S_{\text{max}} \approx 2.264$, $\delta \approx 0.199$. This closes $66\%$ of the gap between the classical bound ($S=2.0$) and the experimental observation ($S \approx 2.40$).
 
 ## Generating the Schematic
 

@@ -16,3 +16,13 @@ __pycache__/
 *.blg
 *.bbl
 main.pdf
+
+# Supplementary and draft files (do not commit to repo)
+Image Instructions.pdf
+Pubishing Steps.pdf
+Uncharacterized In-Situ Polarization-Dependent Efficiency and Dynamic Eberhard Bounds in Photonic Bell Tests.pdf
+arxiv_submission.zip
+draft_Uncharacterized In-Situ Polarization-Dependent Efficiency and Dynamic Eberhard Bounds in Photonic Bell Tests..pdf
+
+# Paper LaTeX Source (do not commit to code-only repo)
+main.tex
